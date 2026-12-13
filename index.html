@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahron Ehrman portfolio</title>
+<meta name="claude:search" content="A personal IT portfolio website for a network and system administrator, with a portrait photo beside the name. Projects appear as clean cards with deep-blue cover art and a label-maker name tape; each opens a case-study page with a short video, the situation before, the reason, a flow diagram, results, challenges, the tools used and a screenshot gallery that opens pictures full size. It also has an about-me section with skills, and contact links with icons for email, phone, WhatsApp, LinkedIn and GitHub. Similar to a developer portfolio or an online resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600&family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+/* VOICE occasion, calm and airy: a personal portfolio, read by IT recruiters and team leads
+   IDEA a well-labelled IT workspace: every project carries a label-maker name tape, stuck on its card
+   PICTURE the portrait beside the name, then project cards with deep-blue cover art and a cream name tape on the edge
+   COLOUR white ground, deep calm blue for bands and covers, cream tape, light sky for lines and highlights, LED green and amber for status
+   TYPE Inter Tight headings, Inter text, Barlow Semi Condensed on the tapes
+   LAYOUT laptop: blue band with name and intro left, portrait right, 2x2 project cards beneath; phone: portrait, name, cards stacked */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1320);--ink:light-dark(#142033,#e6ecf5);--mute:light-dark(#56657c,#9aa9be);--line:light-dark(#e2e8f0,#1f2c40);--surf:light-dark(#fff,#111b2b);--chip:light-dark(#f1f5fa,#17243a);--chipink:light-dark(#34445c,#c3cfdf);--b1:light-dark(#2a4a7c,#1d3458);--b2:light-dark(#1d3763,#13253f);--soft:light-dark(#cfdcf0,#b6c6de);--link:light-dark(#2c5596,#8fb4f0);--pale:light-dark(#b9cdea,#2e4a75);--sky:#8fb4f0;--tape:#f5f3ea;--ok:#22c55e;--amb:#f5a524;--lab:#5b9cf5}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.tape{display:inline-block;background:var(--tape);color:#142033;font:600 clamp(17px,1.8vw,20px)/1.2 "Barlow Semi Condensed",Inter,sans-serif;padding:5px 12px 6px;border-radius:3px;box-shadow:0 1px 2px #14203338,inset 0 0 0 1px #1420330f,inset 0 -2px 0 #14203314}
+.led{display:inline-block;flex:none;width:8px;height:8px;border-radius:50%;background:var(--amb);box-shadow:0 0 6px var(--amb)}
+.led.ok{background:var(--ok);box-shadow:0 0 6px var(--ok)}.led.lab{background:var(--lab);box-shadow:0 0 6px var(--lab)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;line-height:1.4;padding:4px 10px;border-radius:999px;background:var(--chip);color:var(--chipink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="home">
+
+<style>
+.hero{background:linear-gradient(160deg,var(--b1),var(--b2));color:#fff}
+.top{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:0 24px;margin:-10px 0 clamp(10px,2vw,24px)}
+.top a,.back{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;font-weight:500}
+.top a:hover,.back:hover{text-decoration:underline;text-underline-offset:4px}
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(46px,7vw,88px);letter-spacing:-.03em}
+.hero .tape{margin-top:14px}
+.lede{font-size:clamp(17px,1.6vw,19px);line-height:1.6;max-width:58ch;color:var(--soft);margin:18px 0 0}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#fff;color:#1d3763;font-weight:600;text-decoration:none}
+.btn.ghost{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80}
+.btn:hover{background:#e9f0fb}.btn.ghost:hover{background:#ffffff1a}
+.icons{display:flex;gap:10px}
+.ico{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;color:#fff;font-size:18px;text-decoration:none;box-shadow:inset 0 0 0 1.5px #ffffff59}
+.ico:hover{background:#ffffff1a}
+.hero a:focus-visible,.contact a:focus-visible,.phead a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.me{justify-self:end;display:block;width:min(100%,360px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:50% 45%;box-shadow:0 0 0 6px var(--tape),0 26px 50px -24px #000a}
+@media(max-width:760px){.intro{grid-template-columns:1fr}.me{order:-1;justify-self:start;width:124px;box-shadow:0 0 0 4px var(--tape),0 14px 28px -16px #000a}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+<nav class="top" aria-label="Sections"><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="intro">
+<div>
+<h1>Ahron Ehrman</h1>
+<span class="tape">Network &amp; System Administrator</span>
+<p class="lede">I keep users and systems working, on site and remote, and I build tools that take manual work out of IT: PowerShell checks, Google Workspace automations and an AI support bot.</p>
+<div class="cta"><a class="btn" href="#projects">See projects</a><a class="btn ghost" href="#contact">Contact me</a><span class="icons"><a class="ico" href="https://www.linkedin.com/in/ahron-ehrman-53b4b92b9" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a><a class="ico" href="https://github.com/ahronoa" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a class="ico" id="wa" href="#contact" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></span></div>
+</div>
+<img class="me" src="img/ahron.jpg" alt="Ahron Ehrman" width="360" height="360">
+</div>
+</div></header>
+
+<style>
+.sechead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:10px 48px;align-items:end;margin-bottom:26px}
+.sechead h2{font-size:clamp(32px,4.2vw,48px)}
+.sechead p{margin:0;color:var(--mute);max-width:62ch}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px)}
+.card{display:flex;flex-direction:column;background:var(--surf);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;transition:box-shadow .2s,transform .2s,border-color .2s}
+.card:hover{transform:translateY(-2px);border-color:light-dark(#c9d5e6,#2c3d57);box-shadow:0 18px 36px -24px #1d3763a6}
+.card:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.thumb{position:relative;display:block;aspect-ratio:16/9;background:radial-gradient(#ffffff17 1px,transparent 1.6px) 0 0/16px 16px,linear-gradient(150deg,#2d5089,#1c355e)}
+.thumb svg,.thumb img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;background:#0d1a2fb8;color:#fff;font-size:13px;font-weight:500;white-space:nowrap}
+.card .tape{position:absolute;left:18px;bottom:0;transform:translateY(50%);z-index:1;max-width:calc(100% - 36px)}
+.cbody{display:flex;flex-direction:column;gap:12px;flex:1;padding:36px 22px 22px}
+.tag{font-size:16px;line-height:1.55}
+.more{margin-top:auto;padding-top:2px;color:var(--link);font-weight:600}
+.note{margin:16px 0 0;color:var(--mute);font-size:14px}
+@media(max-width:760px){.sechead,.cards{grid-template-columns:1fr}.cbody{padding:34px 18px 20px}.card .tape{left:14px;max-width:calc(100% - 28px)}}
+</style>
+<section class="band" id="projects"><div class="wrap">
+<div class="sechead"><h2>Projects</h2><p>Each card is a project. Open one for the full story: the situation before, why I built it, how it works and what I learned.</p></div>
+<div class="cards" id="cards"></div>
+<p class="note" id="draftnote">Draft preview: these write-ups are early versions.</p>
+</div></section>
+
+<style>
+.about .g{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;border-top:1px solid var(--line);padding-top:clamp(28px,4vw,48px)}
+.about h2{font-size:clamp(32px,4.2vw,48px);margin-bottom:18px}
+.story p{margin:0 0 14px;font-size:17px;line-height:1.7;max-width:62ch}
+.stat{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--surf)}
+.stat b{display:block;font:700 clamp(48px,5.4vw,68px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.03em;color:var(--link)}
+.stat p{margin:8px 0 16px;color:var(--mute)}
+.split{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--pale)}
+.split i{width:25%;background:var(--link);margin-right:2px}
+.legend{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-top:10px;font-size:14px;color:var(--mute)}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend span::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--link)}
+.legend span+span::before{background:var(--pale)}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px;margin-top:6px}
+.skills h3{font-size:17px;margin:16px 0 8px}
+.lang{margin:18px 0 0;color:var(--mute)}
+@media(max-width:860px){.about .g{grid-template-columns:1fr}}
+@media(max-width:460px){.skills{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about"><div class="wrap g">
+<div class="story">
+<h2>About me</h2>
+<p>I'm Ahron, a network and system administrator. I serve in an operational unit of the IDF's Military Intelligence Directorate (2024 to 2027), supporting 1,200 users across distributed sites: Active Directory, SCCM, network switches and Tier 1–3 support, on site and remote.</p>
+<p>My way into IT started after six years of Talmudic study in yeshiva and kollel, which trained me to break down hard problems and to learn on my own. From there I joined the Kodkod pre-military technology academy, and then the IDF's IT and systems administration course.</p>
+<p>I keep learning on my own, mostly automation and AI for IT work, and I'm now taking an advanced AI course. This site collects the projects that came out of it.</p>
+<p>At home, I'm married and a father of two girls.</p>
+</div>
+<div>
+<div class="stat">
+<b>1,200</b>
+<p>users supported across distributed sites</p>
+<div class="split" role="img" aria-label="300 users on site and 900 remote"><i></i></div>
+<div class="legend"><span>300 on site, end to end</span><span>900 remote, multi-tier</span></div>
+</div>
+<div class="skills">
+<div><h3>Systems</h3><div class="chips"><span>Active Directory</span><span>Group Policy</span><span>Windows Server</span><span>DNS / DHCP</span><span>SCCM / MECM</span><span>Microsoft 365 / Exchange</span><span>VMware / Hyper-V</span></div></div>
+<div><h3>Networking</h3><div class="chips"><span>TCP/IP</span><span>Switch configuration</span><span>VLAN basics</span><span>Connectivity troubleshooting</span></div></div>
+<div><h3>Support</h3><div class="chips"><span>Tier 1–3 support</span><span>ServiceNow</span><span>RDP and remote tools</span><span>Imaging and hardware repair</span></div></div>
+<div><h3>Automation and AI</h3><div class="chips"><span>PowerShell</span><span>Python</span><span>Google Apps Script</span><span>LLMs and RAG</span><span>Prompt engineering</span></div></div>
+</div>
+<p class="lang">Hebrew: native. English: professional.</p>
+</div>
+</div></section>
+
+<style>
+.contact{background:linear-gradient(160deg,var(--b1),var(--b2));color:#fff}
+.contact h2{font-size:clamp(32px,4.2vw,48px)}
+.contact>.wrap>p{margin:10px 0 0;color:var(--soft)}
+.clist{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.clist a{flex:1 1 auto;display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:#ffffff12;border:1px solid #ffffff21;color:#fff;text-decoration:none}
+@media(max-width:600px){.clist a{flex-basis:100%}}
+.clist a:hover{background:#ffffff21}
+.clist .ic{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--tape);color:#1d3763;font-size:17px}
+.clist small{display:block;font-size:13px;color:var(--soft)}
+.clist b{display:block;font-weight:600;white-space:nowrap}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Happy to talk about any of these projects.</p>
+<div class="clist" id="clist"></div>
+</div></section>
+</div>
+
+<style>
+.phead{background:linear-gradient(160deg,var(--b1),var(--b2));color:#fff}
+.phead h1{font-size:clamp(36px,5.2vw,60px);margin-top:8px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:26px 0 0;padding-top:18px;border-top:1px solid #ffffff33}
+.facts dt{font-size:13px;color:var(--soft)}
+.facts dd{display:flex;align-items:center;gap:8px;margin:2px 0 0;font-weight:600}
+.flowsec h2{font-size:clamp(26px,3vw,34px);margin-bottom:22px}
+.vid{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:16px;margin-bottom:36px}
+.diag{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.route{position:relative;display:flex;justify-content:space-between;gap:24px;padding:4px 0}
+.route .line{position:absolute;top:50%;left:40px;right:40px;height:4px;margin-top:-2px;border-radius:2px;background:light-dark(#b3c7e6,#2e4a75)}
+.pkt{position:absolute;top:50%;left:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--link);box-shadow:0 0 0 4px var(--bg);animation:run 4s linear infinite}
+@keyframes run{from{left:0}to{left:100%}}
+@keyframes runv{from{top:0}to{top:100%}}
+.stn{position:relative;z-index:1;flex:0 1 220px;display:flex;align-items:center;justify-content:center;min-height:88px;padding:14px;border-radius:14px;background:var(--surf);border:1px solid var(--line);box-shadow:0 12px 26px -20px #1d3763b3}
+.stn .tape{font-size:17px;text-align:center}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(28px,5vw,64px);align-items:start;border-top:1px solid var(--line);padding-top:clamp(28px,4vw,48px)}
+.story2{max-width:70ch}
+.story2 h2,.shh{font-size:clamp(23px,2.5vw,28px);margin:34px 0 10px}
+.story2 h2:first-child{margin-top:0}
+.story2 p{margin:0}
+.story2 ol,.story2 ul{margin:0;padding-left:22px}
+.story2 li{margin:6px 0}
+.story2 li::marker{color:var(--link);font-weight:600}
+.ch{margin:0}.ch dt{font-weight:600;margin-top:12px}.ch dd{margin:4px 0 0;color:var(--mute)}
+.res div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:4px 20px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.res div:last-child{border-bottom:1px solid var(--line)}
+.res b{font:700 clamp(28px,3.4vw,40px)/1.1 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;color:var(--link)}
+.res span{color:var(--mute);font-size:15px}
+@media(max-width:600px){.res div{grid-template-columns:1fr}}
+.meta{position:sticky;top:20px;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--surf)}
+.meta h3{font-size:19px;margin:20px 0 8px}
+.meta h3:first-child{margin-top:0}
+.meta p{margin:0;color:var(--mute)}
+.meta a{color:var(--link);font-weight:600}
+.shh{margin-top:0}
+@media(min-width:601px){.route.alt{display:none}}
+@media(max-width:600px){.diag{display:none}}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));grid-auto-flow:dense;gap:20px 18px;align-items:start}
+.shots figure{margin:0}
+.shot{display:block;width:100%;padding:0;aspect-ratio:4/3;border:1px solid var(--line);border-radius:12px;background:var(--chip);overflow:hidden;cursor:zoom-in}
+.shot img{display:block;width:100%;height:100%;object-fit:contain}
+.shots .wide{grid-column:span 2}.shots .xwide{grid-column:1/-1}
+.shots .wide .shot,.shots .xwide .shot{aspect-ratio:auto}
+.shots .wide .shot img,.shots .xwide .shot img{height:auto}
+.shots .tall .shot img{object-fit:cover;object-position:top}
+.shot:hover{border-color:var(--link)}
+.shot:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.shots figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+@media(max-width:600px){.shots .wide{grid-column:auto}}
+.lb{position:fixed;inset:0;z-index:50;overflow:auto;padding:64px max(4vw,16px) 40px;background:#0b1220eb}
+.lb figure{margin:0 auto;max-width:1100px}
+.lb img{display:block;margin:0 auto;max-width:100%;height:auto;border-radius:10px;background:#fff}
+.lb figcaption{margin-top:12px;color:#cfdcf0;font-size:15px;text-align:center}
+.lbx{position:fixed;top:12px;right:max(12px,env(safe-area-inset-right,0px));width:44px;height:44px;border:0;border-radius:50%;background:#ffffff24;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.lbx:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.pn .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pn a{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none;font-weight:600}
+.pn a:hover{border-color:var(--link)}
+.pn a+a{text-align:right}
+.pn span{display:block;font-size:14px;font-weight:400;color:var(--mute)}
+.foot{padding-block:22px;color:var(--mute);font-size:14px}
+@media(max-width:860px){.cols{grid-template-columns:1fr}.meta{position:static}}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.route{flex-direction:column;align-items:center;gap:30px}.stn{flex:none;width:min(100%,320px);min-height:70px}.route .line{top:30px;bottom:30px;left:50%;right:auto;width:4px;height:auto;margin:0 0 0 -2px}.pkt{top:0;left:50%;animation-name:runv}}
+</style>
+<main id="pv" hidden></main>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Screenshot"><button class="lbx" type="button" aria-label="Close">×</button><figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure></div>
+<footer class="band foot"><div class="wrap">© 2026 Ahron Ehrman</div></footer>
+
+<script>
+{
+// Project data: one object per project, same keys as the project.json each project package produces.
+const ALL=[
+{"slug": "facilities-ticketing-system", "title": "Facilities Ticketing System", "tagline": "Replaced a manual Excel log with an automated Google Workspace ticketing system, cutting weekly admin from hours to minutes", "category": "Automation", "status": "In use", "context": "Built during my military service", "date": "2026-12", "tech": ["Google Apps Script", "JavaScript", "Google Sheets", "Google Forms", "Google Drive", "Gmail", "HTML/CSS"], "skills": ["Help desk workflow design", "Requirements gathering", "Google Workspace administration", "Workflow automation", "Troubleshooting from execution logs", "Web app deployment and access settings", "Change management", "End-user support"], "flow": ["Phone report", "Tracking sheet", "Admin update", "Auto emails", "Status page"], "before": "The unit's facilities NCO logged building faults by hand in an Excel file, updated statuses from memory, and posted a weekly screenshot of the file to a WhatsApp group.", "why": "The log took 2–3 hours a week (my estimate), nothing flagged faults that stayed open, and a spreadsheet screenshot is hard to read on a phone.", "solution": "A lightweight help-desk system on Google Workspace: a phone report form with photos, an automated tracking sheet, a mobile admin screen, a public weekly status page, and automatic emails to the NCO and to reporters.", "how": ["A soldier reports a fault from their phone through a Google Form, with photos.", "Apps Script adds a numbered row, files the photos in Drive and emails the NCO.", "Entering the maintenance call number switches the status to In progress.", "Marking Done or Not done (with a reason) records the closing date.", "On Sunday and Thursday at 12:00, the NCO gets a ready WhatsApp message with a status-page link.", "Reporters get a short email when their fault changes status."], "challenges": [{"challenge": "Some test reports sent no alert email.", "solution": "Found in the execution log that an accidental column change broke the status dropdown; added a layout check and made the alert send even if the sheet write fails."}, {"challenge": "The status page would not open on phones signed in to several Google accounts.", "solution": "Confirmed it worked in a private tab, then switched to a web-app URL format that skips Google's account selection."}, {"challenge": "The Google Sheets mobile app hides custom menus.", "solution": "Built a mobile admin screen as an Apps Script web app with a private link."}, {"challenge": "A mis-click could send a wrong update to a reporter.", "solution": "Reporter emails wait 5–10 minutes before sending, and the NCO can switch them off with one tap."}, {"challenge": "Adding features to a system already in use.", "solution": "Shipped three versions with an upgrade function that adds new columns without losing data."}], "results": [{"value": "2–3 h → minutes", "label": "Weekly admin time (my estimate)"}, {"value": "~500", "label": "People who can report a fault from their phone"}, {"value": "Dozens", "label": "Faults reported in the first weeks"}], "learned": ["Real phones and users find bugs that tests miss", "Execution logs point straight to the root cause", "Short feedback loops with the user shaped every version"], "next": ["Track usage and update the results as data grows"], "my_role": "Gathered the requirements with the facilities NCO, made the design decisions, set up a dedicated Google account, installed and deployed the system, tested it on real phones and diagnosed problems from execution logs. Used Claude (AI assistant) as a coding tool to write and test the Apps Script code.", "media": {"video": "video.mp4", "thumbnail": "thumb.jpg", "diagram": "diagram.png", "screenshots": [{"file": "shots/shot-1.png", "caption": "Report form (Hebrew UI): a fault is reported from the phone, with photos. Personal details hidden."}, {"file": "shots/shot-2.png", "caption": "Tracking sheet: automatic IDs, week grouping, status colors and dates. Personal details hidden."}, {"file": "shots/shot-3.png", "caption": "Email alert to the facilities NCO for every new report."}, {"file": "shots/shot-4.png", "caption": "Mobile admin screen: call number, Done / Not done and one-tap WhatsApp status."}, {"file": "shots/shot-5.png", "caption": "Public status page: the Thursday weekly summary."}, {"file": "shots/shot-6.png", "caption": "Automatic email to the reporter when the fault goes into progress."}]}, "links": {"github": "", "demo": ""}},
+{slug:"ops-room-readiness-check",draft:true,title:"Ops-room readiness checker",tagline:"A PowerShell script that replaces the weekend round of checking every computer in an operations room by hand.",category:"Systems",status:"In progress",context:"Built during my military service",date:"2026-11",
+tech:["PowerShell","DNS","ICMP ping","CSV"],skills:["Scripting","Network troubleshooting","Process automation"],
+flow:["Computer list","Network check","Triage","Report by cell"],
+before:"Every weekend the team went from computer to computer in the operations room, checking each one and its equipment by hand to be sure it was ready for an emergency call. The process was manual and outdated.",
+why:"Turn the manual round into a script, built step by step from the easy checks to the hard ones.",
+solution:"A PowerShell script that reads the room's computers from a CSV file, checks each one over the network and prints a summary of the failures, grouped by cell.",
+how:["The room's computers live in a CSV file with two columns: cell and name.","The script checks every computer over the network by name.","It separates names that don't resolve from computers that don't answer, and points to the likely cause of each.","The summary is grouped by cell, so failures are easy to find."],
+challenges:[{challenge:"Code couldn't be copied into the work environment.",solution:"I wrote the script in small pieces, learned what each line does, and typed it in by hand."}],
+results:[],learned:[],next:["Add more checks, one at a time, from easy to hard."],
+my_role:"I designed the checks and the triage, and built the script piece by piece, with Claude explaining each part.",media:{},links:{}},
+{slug:"it-support-ai-bot",draft:true,title:"AI IT-support bot",tagline:"Upgrading my rule-based WhatsApp support bot into an AI assistant that answers only from an approved knowledge base.",category:"AI",status:"In progress",context:"AI course final project",date:"2026-12",
+tech:["WhatsApp","Claude","RAG","AutoResponder"],skills:["Help-desk automation","Prompt engineering","Knowledge-base design"],
+flow:["WhatsApp question","Knowledge base search","Grounded answer","Reply"],
+before:"My first support bot, built with the AutoResponder app, cut users' waiting time by giving basic answers until a representative took over. Its answers came from fixed rules.",
+why:"Let the bot understand questions written in free text, while answering only from a knowledge-base document we prepare.",
+solution:"A WhatsApp bot that pairs a large language model with retrieval (RAG): it finds the relevant part of the knowledge base and answers from it alone. My lecturer approved the idea, and it's due in January 2027.",
+how:[],challenges:[],results:[],learned:[],next:[],
+my_role:"I'm designing and building the bot, with Claude as the main model.",media:{},links:{}},
+{slug:"bills-auto-filing",draft:true,title:"Bills auto-filing",tagline:"Every bill that arrives by email lands in an organized Google Drive folder, with no filing by hand.",category:"Automation",status:"In progress",context:"Personal project",date:"2026-10",
+tech:["Gmail","Google Drive"],skills:["Workflow automation","Google Workspace"],
+flow:["Bill email","Sender match","Drive folder"],
+before:"Bills and receipts for electricity, water, phone, road tolls, parking and more arrive by email from many different senders.",
+why:"Keep every bill in one organized place without filing anything by hand.",
+solution:"A permanent automation that files each emailed bill into an organized Google Drive folder holding all of them.",
+how:[],challenges:[],results:[],learned:[],next:[],
+my_role:"I mapped which sender sends which bill.",media:{},links:{}}
+];
+// Draft projects show only in the preview; the public site on github.io shows finished projects only
+const SHOW_DRAFTS=!/\.github\.io$/.test(location.hostname);
+const P=ALL.filter(p=>SHOW_DRAFTS||!p.draft);
+
+const LED={"In use":"ok","Completed":"ok","In progress":"amb","Lab rebuild":"lab"};
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const has=a=>Array.isArray(a)&&a.length>0;
+const L=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join("");
+const chips=a=>`<span class="chips">${(a||[]).map(t=>`<span>${esc(t)}</span>`).join("")}</span>`;
+const when=d=>{const [y,m]=String(d||"").split("-");return m?`${MON[+m-1]||""} ${y}`:(y||"")};
+const src=(p,f)=>/^https?:\/\//.test(f)?f:`projects/${p.slug}/${f}`;
+const svg=s=>`<svg viewBox="0 0 160 90" aria-hidden="true">${s}</svg>`;
+const arrow=(x,y)=>`<path d="M${x} ${y}h13" stroke="#f5f3ea" stroke-width="2.5" stroke-linecap="round"/><path d="M${x+11} ${y-5}l6 5-6 5z" fill="#f5f3ea"/>`;
+
+// Contact details are assembled here, so simple bots that read the raw HTML don't collect them
+const PH=["052","830","9546"],phone=PH.join("-"),intl="972"+PH.join("").slice(1),mail=["ahronehrman","gmail.com"].join("@");
+const C=[
+["fa-solid fa-envelope","Email",mail,"mailto:"+mail],
+["fa-solid fa-phone","Phone",phone,"tel:+"+intl],
+["fa-brands fa-whatsapp","WhatsApp","Send a message","https://wa.me/"+intl],
+["fa-brands fa-linkedin-in","LinkedIn","Ahron Ehrman","https://www.linkedin.com/in/ahron-ehrman-53b4b92b9"],
+["fa-brands fa-github","GitHub","ahronoa","https://github.com/ahronoa"]
+];
+document.getElementById("clist").innerHTML=C.map(([i,l,v,h])=>`<a href="${esc(h)}"><span class="ic"><i class="${i}" aria-hidden="true"></i></span><span><small>${l}</small><b>${esc(v)}</b></span></a>`).join("");
+document.getElementById("wa").href="https://wa.me/"+intl;
+
+// Cover art for each card until a project's own thumbnail arrives
+const G={
+"ops-room-readiness-check":()=>{let s="";[[0,0,0,0,0,0],[0,0,0,1,0,0],[0,0,2,0,0,0]].forEach((c,ci)=>{const X=18+ci*42;s+=`<rect x="${X}" y="18" width="40" height="52" rx="5" fill="#ffffff12" stroke="#ffffff38"/>`;c.forEach((v,k)=>{const x=X+7+(k%2)*14,y=25+Math.floor(k/2)*15;s+=`<rect x="${x}" y="${y}" width="12" height="8" rx="1.5" fill="#14284a" stroke="${["#22c55e","#f5a524","#ff6b6b"][v]}" stroke-width="1.4"/><rect x="${x+4.5}" y="${y+9}" width="3" height="2.5" fill="#8fb4f0"/>`})});return svg(s)},
+"fault-tracking-system":()=>svg(`<rect x="22" y="16" width="48" height="56" rx="4" fill="#f5f3ea"/><rect x="28" y="23" width="26" height="3.5" rx="1.75" fill="#9aa8bc"/><rect x="28" y="31" width="36" height="6" rx="1.5" fill="#fff" stroke="#cfd6e2"/><rect x="28" y="41" width="36" height="6" rx="1.5" fill="#fff" stroke="#cfd6e2"/><rect x="28" y="51" width="18" height="15" rx="2" fill="#3a5f99"/><path d="M30 64l5-6 3 3 3-3 4 6z" fill="#dbe6f7"/>${arrow(76,44)}<rect x="98" y="16" width="42" height="56" rx="4" fill="#14284a" stroke="#ffffff2e"/>${[0,1,2,3,4].map(r=>`<rect x="103" y="${23+r*9.5}" width="19" height="5" rx="1.5" fill="#3a5f99"/><rect x="125" y="${23+r*9.5}" width="10" height="5" rx="2.5" fill="${["#22c55e","#f5a524","#22c55e","#f5a524","#8fb4f0"][r]}"/>`).join("")}`),
+"it-support-ai-bot":()=>svg(`<rect x="66" y="18" width="74" height="16" rx="8" fill="#f5f3ea"/><rect x="74" y="24" width="44" height="4" rx="2" fill="#9aa8bc"/><rect x="22" y="40" width="84" height="24" rx="10" fill="#14284a" stroke="#ffffff2e"/><rect x="30" y="47" width="56" height="4" rx="2" fill="#dbe6f7"/><rect x="30" y="55" width="36" height="4" rx="2" fill="#8fb4f0"/><path d="M114 50l13-4v22l-13 4z" fill="#8fb4f0"/><path d="M127 46l13 4v22l-13-4z" fill="#dbe6f7"/><path d="M112 56h-4" stroke="#8fb4f0" stroke-width="2" stroke-dasharray="2 2.5"/>`),
+"bills-auto-filing":()=>svg(`<rect x="22" y="27" width="46" height="34" rx="3" fill="#f5f3ea"/><path d="M23 29l22 16 22-16" fill="none" stroke="#9aa8bc" stroke-width="2"/>${arrow(76,44)}${[0,1,2].map(k=>`<path d="M${100+k*3} ${18+k*17}h12l3 3h23v13h-38z" fill="${["#8fb4f0","#b7cff5","#dbe6f7"][k]}"/>`).join("")}`),
+_:p=>{const n=Math.max((p.flow||[]).length,2),w=124/n;let s=`<path d="M${18+w/2} 44H${142-w/2}" stroke="#8fb4f0" stroke-width="3"/>`;for(let i=0;i<n;i++)s+=`<rect x="${18+i*w+5}" y="32" width="${w-10}" height="24" rx="4" fill="#f5f3ea"/>`;return svg(s)}
+};
+
+if(!P.some(p=>p.draft))document.getElementById("draftnote").hidden=true;
+document.getElementById("cards").innerHTML=P.map(p=>`<a class="card" href="#${esc(p.slug)}"><span class="thumb">${p.media&&p.media.thumbnail?`<img src="${esc(src(p,p.media.thumbnail))}" alt="">`:(G[p.slug]||G._)(p)}<span class="badge"><i class="led ${LED[p.status]||"amb"}"></i>${esc(p.status)}</span><span class="tape">${esc(p.title)}</span></span><span class="cbody"><span class="tag">${esc(p.tagline)}</span>${chips(p.tech)}<span class="more">Read the case study →</span></span></a>`).join("");
+
+const route=(f,c="")=>has(f)?`<div class="route ${c}"><span class="line"><i class="pkt"></i></span>${f.map(s=>`<span class="stn"><span class="tape">${esc(s)}</span></span>`).join("")}</div>`:"";
+
+function page(p){
+const i=P.indexOf(p),pr=P[(i+P.length-1)%P.length],nx=P[(i+1)%P.length],m=p.media||{},k=p.links||{};
+const S=(t,b)=>b?`<h2>${t}</h2>${b}`:"";
+const story=[
+has(p.results)&&S("Results",`<div class="res">${p.results.map(r=>`<div><b>${esc(r.value)}</b><span>${esc(r.label)}</span></div>`).join("")}</div>`),
+S("The situation before",p.before&&`<p>${esc(p.before)}</p>`),
+S("Why I built it",p.why&&`<p>${esc(p.why)}</p>`),
+S("What I built",p.solution&&`<p>${esc(p.solution)}</p>`),
+S("How it works",has(p.how)&&`<ol>${L(p.how)}</ol>`),
+S("Challenges and how I solved them",has(p.challenges)&&`<dl class="ch">${p.challenges.map(c=>`<dt>${esc(c.challenge)}</dt><dd>${esc(c.solution)}</dd>`).join("")}</dl>`),
+S("What I learned",has(p.learned)&&`<ul>${L(p.learned)}</ul>`),
+S("What's next",has(p.next)&&`<ul>${L(p.next)}</ul>`)
+].filter(Boolean).join("");
+const links=[k.github&&`<a href="${esc(k.github)}">Code on GitHub</a>`,k.demo&&`<a href="${esc(k.demo)}">Live demo</a>`].filter(Boolean).join("<br>");
+const media=m.video?`<video class="vid" controls playsinline preload="metadata"${m.thumbnail?` poster="${esc(src(p,m.thumbnail))}"`:""} src="${esc(src(p,m.video))}"></video>`:"";
+const shots=has(m.screenshots)?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="shh">Screenshots</h2><div class="shots">${m.screenshots.map(s=>`<figure><button class="shot" type="button" data-src="${esc(src(p,s.file))}" data-cap="${esc(s.caption)}" aria-label="Open screenshot: ${esc(s.caption)}"><img src="${esc(src(p,s.file))}" alt="${esc(s.caption)}"></button><figcaption>${esc(s.caption)}</figcaption></figure>`).join("")}</div></div></section>`:"";
+return `<header class="band phead"><div class="wrap"><a class="back" href="#projects">← All projects</a><h1>${esc(p.title)}</h1><p class="lede">${esc(p.tagline)}</p><dl class="facts"><div><dt>Status</dt><dd><i class="led ${LED[p.status]||"amb"}"></i>${esc(p.status)}</dd></div><div><dt>Context</dt><dd>${esc(p.context)}</dd></div><div><dt>When</dt><dd>${esc(when(p.date))}</dd></div><div><dt>Type</dt><dd>${esc(p.category)}</dd></div></dl></div></header>`
++`<section class="band flowsec"><div class="wrap">${media}<h2>How it flows</h2>${m.diagram?`<img class="diag" src="${esc(src(p,m.diagram))}" alt="Flow diagram of ${esc(p.title)}">`+route(p.flow,"alt"):route(p.flow)}</div></section>`
++`<section class="band" style="padding-top:0"><div class="wrap cols"><article class="story2">${story}</article><aside class="meta"><h3>Tools</h3>${chips(p.tech)}${has(p.skills)?`<h3>Skills it shows</h3>${chips(p.skills)}`:""}${p.my_role?`<h3>My role</h3><p>${esc(p.my_role)}</p>`:""}${links?`<h3>Links</h3><p>${links}</p>`:""}</aside></div></section>`
++shots
++`<nav class="band pn" aria-label="More projects"><div class="wrap"><a href="#${esc(pr.slug)}"><span>Previous project</span>${esc(pr.title)}</a><a href="#${esc(nx.slug)}"><span>Next project</span>${esc(nx.title)}</a></div></nav>`;
+}
+
+const home=document.getElementById("home"),pv=document.getElementById("pv");
+
+// Screenshot viewer: shapes each tile by the picture's proportions, opens the full picture on click
+const lb=document.getElementById("lb"),lbi=document.getElementById("lbimg"),lbc=document.getElementById("lbcap");let lastFocus=null;
+const closeLb=()=>{lb.hidden=true;lbi.removeAttribute("src");document.body.style.overflow="";if(lastFocus)lastFocus.focus()};
+const shape=im=>{const r=im.naturalWidth/im.naturalHeight,fig=im.closest("figure");if(!fig||!r)return;fig.classList.add(r>3.5?"xwide":r>1.6?"wide":r<.8?"tall":"std")};
+pv.addEventListener("click",e=>{const b=e.target.closest(".shot");if(!b)return;lastFocus=b;lbi.src=b.dataset.src;lbi.alt=b.dataset.cap||"";lbc.textContent=b.dataset.cap||"";lb.hidden=false;document.body.style.overflow="hidden";lb.querySelector(".lbx").focus()});
+lb.addEventListener("click",e=>{if(e.target===lb||e.target.closest(".lbx"))closeLb()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!lb.hidden)closeLb()});
+
+function show(){
+if(!lb.hidden)closeLb();
+let h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+const p=P.find(x=>x.slug===h);
+if(p){pv.innerHTML=page(p);home.hidden=true;pv.hidden=false;window.scrollTo(0,0);pv.querySelectorAll(".shot img").forEach(im=>{if(im.complete&&im.naturalWidth)shape(im);else im.addEventListener("load",()=>shape(im))})}
+else{pv.hidden=true;pv.innerHTML="";home.hidden=false;const el=h&&document.getElementById(h);if(el)el.scrollIntoView()}
+}
+addEventListener("hashchange",show);
+show();
+}
+</script>
+</body>
+</html>
