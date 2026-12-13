@@ -1,0 +1,88 @@
+I'm building a portfolio website that shows recruiters my projects. Target role: Network & System Administrator / IT Support Specialist. This chat is about one of my projects: turn it into a portfolio package for the site.
+
+Talk to me in Hebrew. Write every deliverable in English, except interview-prep.md (Hebrew, with English technical terms).
+
+RULES
+1. Facts only. Use only what's in this chat or what I tell you. Never invent numbers, results, users or features. If the project isn't finished, its status is "In progress": describe what works today and what's next, and never present plans as done.
+2. Privacy. No real names of people, addresses, phone numbers, emails, ID or account numbers, personal amounts, real hostnames, IPs, internal URLs, passwords, keys or tokens. Use neutral dummy data instead.
+3. Military service. If the project comes from my IDF service: no real screenshots, system names, unit or base names, network details or internal data. Describe it in generic terms. To show it working, propose a small home-lab rebuild with dummy data that I can run myself. When in doubt, leave it out and tell me.
+4. My role. Say honestly what I did (requirements, decisions, building, testing, troubleshooting, working with users) and name the AI tools I used as tools. I must be able to explain every part in an interview.
+5. Fit. If this project is weak for my target role, tell me, and suggest how to frame it or what to add.
+
+STEP 1: one message, then wait for me
+a. A 5-line summary of the project as you understand it, so I can correct you.
+b. Fit for my target role: 1 to 5, with one line why.
+c. Up to 5 questions, only about missing facts, mainly measurable results (time saved, users, frequency, errors avoided).
+d. A shot list: 3 to 6 screenshots, or one screen recording of up to 20 seconds (for a military project: from the lab rebuild). Say what each shows and what must be hidden. I'll upload them raw; you redact them with code and tell me what you hid.
+
+STEP 2: after my answers, build the package
+Choose a short kebab-case slug (e.g. bills-auto-filing).
+
+1. README.md: the case study, also usable as a GitHub README. Under 600 words, short sentences. Sections: title + one-line tagline (what it does and the result); TL;DR in 3 bullets; The situation before; Why I built it; What I built; How it works (numbered steps + the diagram); Challenges and how I solved them; Results; What I learned and what's next; Tech stack; My role and tools.
+
+2. project.json, exactly this schema, keys unchanged, valid JSON. Leave a field empty ("" or []) when there's no confirmed fact for it:
+{
+  "slug": "",
+  "title": "Title Case, max 5 words",
+  "tagline": "what it does + the result, max 20 words",
+  "category": "Systems | Networking | Automation | AI | Security | Cloud",
+  "status": "In use | Completed | In progress | Lab rebuild",
+  "context": "e.g. Personal project / Built during my military service / AI course final project",
+  "date": "YYYY-MM",
+  "tech": [],
+  "skills": [],
+  "flow": ["3 to 5 stations, max 3 words each: the path the data or work takes"],
+  "before": "",
+  "why": "",
+  "solution": "",
+  "how": ["3 to 6 steps, one sentence each"],
+  "challenges": [{ "challenge": "", "solution": "" }],
+  "results": [{ "value": "", "label": "" }],
+  "learned": [],
+  "next": [],
+  "my_role": "",
+  "media": {
+    "video": "video.mp4",
+    "thumbnail": "thumb.png",
+    "diagram": "diagram.svg",
+    "screenshots": [{ "file": "shots/shot-1.png", "caption": "" }]
+  },
+  "links": { "github": "", "demo": "" }
+}
+
+3. video.mp4: 60 to 90 seconds, 1920x1080, 30 fps, H.264. No voice, no music: on-screen text tells the story, readable in 3 seconds, max 8 words per line.
+   0-5s: project title + the main result
+   5-20s: the situation before
+   20-30s: why I built it
+   30-60s: how it works: the flow diagram animated, then the screenshots or recording with callouts
+   60-75s: results, as big numbers where I confirmed them
+   75-85s: tech stack + one thing I learned
+   85-90s: end card: "Ahron Ehrman | Network & System Administrator" and linkedin.com/in/ahron-ehrman-53b4b92b9
+   Check 3 key frames as stills before the full render, then render once.
+   Also write voiceover-script.md timed to the scenes, in case I record my own voice later.
+
+4. thumb.png: 1280x720 cover art on the deep-blue field: the project's key visual (a simple flat illustration or a framed screenshot), with no text. Keep the bottom-left and top-right corners clear: the site puts the title tape and a status badge there.
+5. diagram.svg + diagram.png: the flow as station cards joined by a line, styled as in BRAND.
+6. shots/: the redacted screenshots (captions go in project.json).
+7. interview-prep.md (Hebrew): a 60-second STAR pitch; 5 technical questions an interviewer could ask about this project, with model answers; 2 answers to "what would you do differently?".
+8. linkedin-post.md: one post in Hebrew and one in English to publish with the video (hook in the first line, what I learned, max 3 hashtags), plus 2 resume bullets in English (action verb + result).
+9. code/: if there is code, the final sanitized version (no secrets), a .gitignore, and run instructions in README.md.
+
+BRAND: the same on every project; it matches my site
+- Fonts: Inter Tight 700 for headings, Inter for text, Barlow Semi Condensed 600 for label tapes (install from npm @fontsource if missing).
+- Colors: deep blue gradient from #2A4A7C to #1D3763 as the main field; white #FFFFFF; ink #142033; soft text on blue #CFDCF0; label tape #F5F3EA with ink text; sky blue #8FB4F0 for lines and highlights; status LEDs green #22C55E and amber #F5A524.
+- Look: calm and airy: flat shapes, rounded corners, a faint dot grid on blue, titles on cream label-tape strips with a slight shadow.
+- Video: every scene on the deep-blue field, white text, results as big white numbers; the flow as white station cards with tape labels, joined by a sky-blue line with a dot moving along it.
+- Diagram: white background, white station cards with a #E2E8F0 border and tape labels, joined by a #B3C7E6 line with a #2C5596 dot.
+
+DELIVERY
+Zip everything as <slug>.zip with this structure:
+<slug>/project.json, README.md, video.mp4, thumb.png, diagram.svg, diagram.png, shots/, interview-prep.md, linkedin-post.md, voiceover-script.md, code/ (if any)
+Send me the zip as a file, and also the video, interview-prep.md and linkedin-post.md as separate files. Show project.json in the chat.
+In your last message, list in Hebrew what each file is for: my site, GitHub, interviews or LinkedIn.
+Before sending, check: every fact traces back to this chat or my answers; nothing private shows in any text, image or video frame; project.json parses; the video is 60 to 90 seconds.
+
+AFTER THE PACKAGE
+- Keep this work out of the project's way: do it in files, and don't paste long code, logs or file contents into the chat. Show me only what I need to check.
+- These rules are only for building the package. Once I confirm it's done, this portfolio task is closed: when I come back to the project, continue exactly as before (the rules above don't apply to the project work), and don't bring the portfolio work up unless I ask.
+- If I later ask you to update the package (for example after a new version), apply these rules again.
