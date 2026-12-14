@@ -35,6 +35,7 @@ a.lsw:hover{background:#ffffff1a;text-decoration:none}
 .lsw:lang(he){font-family:Heebo,var(--fb)}
 .intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
 .hero h1{font-size:clamp(46px,7vw,88px);letter-spacing:-.03em}
+:lang(he) .hero h1{letter-spacing:-.01em}
 .hero .tape{margin-top:14px}
 .lede{font-size:clamp(17px,1.6vw,19px);line-height:1.6;max-width:58ch;color:var(--soft);margin:18px 0 0}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px}

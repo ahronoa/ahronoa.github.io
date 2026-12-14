@@ -12,13 +12,13 @@ en:{more:"Read the case study →",back:"← All projects",status:"Status",conte
 results:"Results",before:"The situation before",why:"Why I built it",what:"What I built",how:"How it works",ch:"Challenges and how I solved them",
 learned:"What I learned",next:"What's next",tools:"Tools",skills:"Skills it shows",role:"My role",links:"Links",code:"Code on GitHub",demo:"Live demo",
 shots:"Screenshots",open:"Open screenshot: ",prev:"Previous project",nextp:"Next project",morep:"More projects",diag:"Flow diagram of ",vnote:"",
-email:"Email",phone:"Phone",wa:"WhatsApp",waText:"Send a message",li:"LinkedIn",gh:"GitHub",other:"עברית",otherLang:"he",title:"Ahron Ehrman portfolio",
+email:"Email",phone:"Phone",wa:"WhatsApp",waText:"Send a message",li:"LinkedIn",liName:"Ahron Ehrman",gh:"GitHub",other:"עברית",otherLang:"he",title:"Ahron Ehrman portfolio",
 mon:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],st:{},cat:{}},
 he:{more:"לסיפור המלא ←",back:"→ לכל הפרויקטים",status:"סטטוס",context:"הקשר",when:"מתי",type:"סוג",flows:"התהליך בקצרה",
 results:"תוצאות",before:"המצב לפני",why:"למה בניתי את זה",what:"מה בניתי",how:"איך זה עובד",ch:"אתגרים ואיך פתרתי אותם",
 learned:"מה למדתי",next:"מה הלאה",tools:"כלים",skills:"מיומנויות שהפרויקט מראה",role:"התפקיד שלי",links:"קישורים",code:"הקוד בגיטהאב",demo:"הדגמה חיה",
 shots:"צילומי מסך",open:"פתיחת צילום המסך: ",prev:"הפרויקט הקודם",nextp:"הפרויקט הבא",morep:"פרויקטים נוספים",diag:"תרשים זרימה של ",vnote:"הסרטון באנגלית",
-email:"אימייל",phone:"טלפון",wa:"וואטסאפ",waText:"שליחת הודעה",li:"לינקדאין",gh:"גיטהאב",other:"English",otherLang:"en",title:"Ahron Ehrman | תיק עבודות",
+email:"אימייל",phone:"טלפון",wa:"וואטסאפ",waText:"שליחת הודעה",li:"לינקדאין",liName:"אהרון ארמן",gh:"גיטהאב",other:"English",otherLang:"en",title:"אהרון ארמן | תיק עבודות",
 mon:["ינואר","פברואר","מרץ","אפריל","מאי","יוני","יולי","אוגוסט","ספטמבר","אוקטובר","נובמבר","דצמבר"],
 st:{"In use":"בשימוש","Completed":"הושלם","In progress":"בעבודה","Lab rebuild":"שחזור במעבדה"},
 cat:{Automation:"אוטומציה",Systems:"מערכות",Networking:"תקשורת",AI:"בינה מלאכותית",Security:"אבטחת מידע",Cloud:"ענן"}}
@@ -47,7 +47,7 @@ const C=[
 ["fa-solid fa-envelope",UI.email,mail,"mailto:"+mail,1],
 ["fa-solid fa-phone",UI.phone,phone,"tel:+"+intl,1],
 ["fa-brands fa-whatsapp",UI.wa,UI.waText,"https://wa.me/"+intl],
-["fa-brands fa-linkedin-in",UI.li,"Ahron Ehrman","https://www.linkedin.com/in/ahron-ehrman-53b4b92b9",1],
+["fa-brands fa-linkedin-in",UI.li,UI.liName,"https://www.linkedin.com/in/ahron-ehrman-53b4b92b9",LANG==="en"],
 ["fa-brands fa-github",UI.gh,"ahronoa","https://github.com/ahronoa",1]
 ];
 document.getElementById("clist").innerHTML=C.map(([i,l,v,h,ltr])=>`<a href="${esc(h)}"><span class="ic"><i class="${i}" aria-hidden="true"></i></span><span><small>${l}</small><b>${ltr?`<bdi dir="ltr">${esc(v)}</bdi>`:esc(v)}</b></span></a>`).join("");
